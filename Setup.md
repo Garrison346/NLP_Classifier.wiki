@@ -20,12 +20,12 @@ dependencies, and prepare your local environment.
 
 Before setting up the project, ensure the following tools are installed:
 
-  Tool      Purpose                               Version
-  --------- ------------------------------------- ----------
-  Python    Primary programming language          3.13+
-  uv        Python package and project manager    Latest
-  Git       Version control system                Latest
-  VS Code   Recommended development environment   Optional
+| Tool     | Purpose                              | Version |
+|----------|--------------------------------------|---------|
+| Python   | Primary programming language         | 3.13+   |
+| uv       | Python package and project manager   | Latest  |
+| Git      | Version control system                | Latest  |
+| VS Code  | Recommended development environment  | Optional |
 
 ### Verify Installations
 
