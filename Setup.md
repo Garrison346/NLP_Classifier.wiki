@@ -3,12 +3,19 @@ Welcome to the NLP_Classifier wiki!
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1><span>Project Setup</span></h1><h2><span>1. Overview</span></h2><p><span>This document explains how to set up the </span><strong><span>NLP Classifier</span></strong><span> project in a local development environment.</span></p><p><span>The project uses Python and </span><code><span>uv</span></code><span> for dependency management and virtual environment management. Follow the instructions below to clone the repository, install dependencies, and prepare your local environment.</span></p><h2><span>2. Prerequisites</span></h2><p><span>Before setting up the project, ensure the following tools are installed:</span></p>
+<html>
+<body>
+<!--StartFragment-->
 Tool | Purpose | Version
 -- | -- | --
 Python | Primary programming language | Version specified in .python-version
 uv | Python package and project manager | Latest
 Git | Version control system | Latest
 VS Code | Recommended development environment | Optional
+
+<!--EndFragment-->
+</body>
+</html>
 
 <h3><span>Verify Installations</span></h3><p><span>Open a terminal and run:</span></p><pre><code><span>python --version
 uv --version
