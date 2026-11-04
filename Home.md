@@ -34,10 +34,10 @@ Rather than relying entirely on pretrained language models or LLMs, this project
 
 ```text
 NLP_Classifier/
+│
 ├── data/
-│   ├── documents/
 │   └── intents.json
-├── models/
+│
 ├── src/
 │   └── nlp_classifier/
 │       ├── __init__.py
@@ -47,10 +47,13 @@ NLP_Classifier/
 │       ├── document_classifier.py
 │       ├── document_processor.py
 │       └── chatbot.py
+│
 ├── tests/
 │   ├── test_preprocessing.py
 │   └── test_intent_classifier.py
-├── notebooks/
+│
+├── .python-version
+├── .gitignore
 ├── pyproject.toml
 ├── uv.lock
 └── README.md
